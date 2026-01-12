@@ -11,31 +11,33 @@
     />
   </head>
   <body class="container">
-    <header class="header">
-      <div class="header__inner">
-        <div class="header__brand">
-          <h1 class="header__title">Fantasma Pop</h1>
-          <p class="header__subtitle">Dulzura Espeluznante</p>
-        </div>
+<header class="header">
+  <div class="header__inner">
+    <div class="header__brand">
+      <h1 class="header__title">Fantasma Pop</h1>
+      <p class="header__subtitle">Dulzura Espeluznante</p>
+    </div>
 
-        <nav class="header__nav">
-          <ul class="header__nav-list">
-            <li class="header__nav-item">
-              <a href="#" class="header__nav-link">Producto</a>
-            </li>
-            <li class="header__nav-item">
-              <a href="#" class="header__nav-link">Sabores</a>
-            </li>
-            <li class="header__nav-item">
-              <a href="#" class="header__nav-link">Contacto</a>
-            </li>
-          </ul>
-        </nav>
-        <div>
-        <button class="header-btn">Comprar</button>
-        <section></section>
-      </div>
-    </header>
+    <button class="header__hamburger" aria-label="Menú">☰</button>
+
+    <nav class="header__nav">
+      <ul class="header__nav-list">
+        <li class="header__nav-item">
+          <a href="#" class="header__nav-link">Producto</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="#" class="header__nav-link">Sabores</a>
+        </li>
+        <li class="header__nav-item">
+          <a href="#" class="header__nav-link">Contacto</a>
+        </li>
+      </ul>
+    </nav>
+
+    <button class="header-btn">Comprar</button>
+  </div>
+</header>
+
 
     <main>
       <main>
@@ -51,5 +53,14 @@
       </div>
     </div>
   </section>
+<script>
+  const burger = document.querySelector('.header__hamburger');
+  const nav    = document.querySelector('.header__nav');
+
+  burger.addEventListener('click', () => {
+    nav.classList.toggle('nav-open');
+  });
+</script>
+
   </body>
 </html>
